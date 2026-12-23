@@ -45,13 +45,13 @@ A few repositories exploring features used in mobile development:
 ## Connect
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/mohsinnaqvi606/"><img src="assets/social-icons/linkedin.svg" width="20" height="20" align="middle" alt=""> LinkedIn</a>
-  &nbsp; · &nbsp;
-  <a href="https://stackoverflow.com/users/16043732/mohsin-naqvi"><img src="assets/social-icons/stack-overflow.svg" width="20" height="20" align="middle" alt=""> Stack Overflow</a>
-  &nbsp; · &nbsp;
-  <a href="https://x.com/mohsinnaqvi606"><img src="assets/social-icons/twitter-x.svg" width="20" height="20" align="middle" alt=""> X</a>
-  &nbsp; · &nbsp;
-  <a href="https://www.instagram.com/mohsinnaqvi606/"><img src="assets/social-icons/instagram.svg" width="20" height="20" align="middle" alt=""> Instagram</a>
-  &nbsp; · &nbsp;
-  <a href="https://www.facebook.com/mohsinnaqvi606"><img src="assets/social-icons/facebook.svg" width="20" height="20" align="middle" alt=""> Facebook</a>
+  <a href="https://www.linkedin.com/in/mohsinnaqvi606/"><img src="assets/social-links/linkedin.svg" width="108" height="32" alt="LinkedIn"></a>
+  &nbsp;
+  <a href="https://stackoverflow.com/users/16043732/mohsin-naqvi"><img src="assets/social-links/stack-overflow.svg" width="148" height="32" alt="Stack Overflow"></a>
+  &nbsp;
+  <a href="https://x.com/mohsinnaqvi606"><img src="assets/social-links/twitter-x.svg" width="54" height="32" alt="X"></a>
+  &nbsp;
+  <a href="https://www.instagram.com/mohsinnaqvi606/"><img src="assets/social-links/instagram.svg" width="120" height="32" alt="Instagram"></a>
+  &nbsp;
+  <a href="https://www.facebook.com/mohsinnaqvi606"><img src="assets/social-links/facebook.svg" width="118" height="32" alt="Facebook"></a>
 </p>
