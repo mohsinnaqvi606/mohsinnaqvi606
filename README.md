@@ -57,8 +57,3 @@ For technical questions and answers, visit my [Stack Overflow profile](https://s
 - [Facebook](https://www.facebook.com/mohsinnaqvi606)
 
 </details>
-
----
-
-[View my GitHub activity](https://github.com/mohsinnaqvi606?tab=overview)
-
