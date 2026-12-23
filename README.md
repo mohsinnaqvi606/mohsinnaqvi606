@@ -42,18 +42,10 @@ A few repositories exploring features used in mobile development:
 
 [![Most used languages in public repositories](https://github-readme-stats.vercel.app/api/top-langs/?username=mohsinnaqvi606&theme=dark&hide_border=false&layout=compact)](https://github.com/mohsinnaqvi606?tab=repositories)
 
-[View activity directly on GitHub](https://github.com/mohsinnaqvi606?tab=overview)
-
 ## Connect
 
-For professional conversations, find me on [LinkedIn](https://www.linkedin.com/in/mohsinnaqvi606/).  
-For technical questions and answers, visit my [Stack Overflow profile](https://stackoverflow.com/users/16043732/mohsin-naqvi).
-
-<details>
-<summary>Other social profiles</summary>
-
+- [LinkedIn](https://www.linkedin.com/in/mohsinnaqvi606/)
+- [Stack Overflow](https://stackoverflow.com/users/16043732/mohsin-naqvi)
 - [X](https://x.com/mohsinnaqvi606)
 - [Instagram](https://www.instagram.com/mohsinnaqvi606/)
 - [Facebook](https://www.facebook.com/mohsinnaqvi606)
-
-</details>
