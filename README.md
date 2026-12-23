@@ -44,8 +44,8 @@ A few repositories exploring features used in mobile development:
 
 ## Connect
 
-- [LinkedIn](https://www.linkedin.com/in/mohsinnaqvi606/)
-- [Stack Overflow](https://stackoverflow.com/users/16043732/mohsin-naqvi)
-- [X](https://x.com/mohsinnaqvi606)
-- [Instagram](https://www.instagram.com/mohsinnaqvi606/)
-- [Facebook](https://www.facebook.com/mohsinnaqvi606)
+- <img src="assets/social-icons/linkedin.svg" width="20" height="20" alt=""> [LinkedIn](https://www.linkedin.com/in/mohsinnaqvi606/)
+- <img src="assets/social-icons/stack-overflow.svg" width="20" height="20" alt=""> [Stack Overflow](https://stackoverflow.com/users/16043732/mohsin-naqvi)
+- <img src="assets/social-icons/twitter-x.svg" width="20" height="20" alt=""> [X](https://x.com/mohsinnaqvi606)
+- <img src="assets/social-icons/instagram.svg" width="20" height="20" alt=""> [Instagram](https://www.instagram.com/mohsinnaqvi606/)
+- <img src="assets/social-icons/facebook.svg" width="20" height="20" alt=""> [Facebook](https://www.facebook.com/mohsinnaqvi606)
