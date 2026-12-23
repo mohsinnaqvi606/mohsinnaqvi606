@@ -1,53 +1,64 @@
-# 💫 About Me  
+# Hi, I'm Mohsin Naqvi 👋
 
-👋 **Hi, I'm Mohsin Naqvi!**  
+### Senior Flutter Developer · Android & iOS
 
-I am an experienced **Flutter developer** with 5+ years of expertise in designing and developing high-quality, cross-platform mobile applications. My focus lies in creating efficient, scalable, and visually appealing solutions that deliver exceptional user experiences.  
+I build cross-platform mobile applications with Flutter and Dart. With **5+ years of experience**, my work focuses on mobile interfaces, API integrations, VoIP and call flows, Firebase, and deep linking.
 
-
-## 🔧 Technical Skills  
-
-- **Flutter & Dart**: Proficient in building responsive and performant applications for iOS and Android.  
-- **UI/UX Design**: Expertise in crafting intuitive, user-friendly interfaces and ensuring design consistency.  
-- **API Integration**: Extensive experience in integrating RESTful APIs for seamless communication between apps and backends.  
-- **VoIP Integration**: Skilled in implementing VoIP features for real-time voice communication and call management.  
-- **Deep Links**: Experience in setting up deep links for smooth in-app navigation and external URL handling.  
-- **Firebase**: Skilled in authentication, cloud storage, real-time databases, and push notifications.  
-- **Version Control**: Advanced knowledge of Git for effective collaboration and version management.  
-- **Agile Development**: Hands-on experience with agile methodologies to ensure timely and efficient project delivery.  
-
-
-With a strong foundation in software engineering principles and a passion for innovation, I am committed to delivering robust mobile solutions that align with user needs and business objectives.  
-
-
-
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/mohsinnaqvi606) 
-[![Stack Overflow](https://img.shields.io/badge/-Stackoverflow-FE7A16?logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/16043732/mohsin-naqvi) 
-[![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/mohsinnaqvi606) 
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/mohsinnaqvi606) 
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/mohsinnaqvi606) 
-
-
-## 💻 Tech Stack:
-![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) 
-![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white) 
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) 
-
-
-## 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=mohsinnaqvi606&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=mohsinnaqvi606&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=mohsinnaqvi606&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=mohsinnaqvi606&limit=5&theme=dark&combine_all_yearly_contributions=true)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=mohsinnaqvi606&theme=onedark&no-frame=true&no-bg=false&margin-w=4)
+📍 Islamabad, Pakistan  
+[LinkedIn](https://www.linkedin.com/in/mohsinnaqvi606/) · [Stack Overflow](https://stackoverflow.com/users/16043732/mohsin-naqvi)
 
 ---
-[![](https://visitcount.itsvg.in/api?id=mohsinnaqvi606&icon=5&color=1)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## What I work on
+
+- **Cross-platform apps:** responsive interfaces and application flows for Android and iOS.
+- **Communication features:** VoIP integration, call management, and push notifications.
+- **Connected experiences:** REST APIs, authentication, Firebase services, and deep links.
+- **Native integrations:** working across Flutter, Kotlin, and Java when a feature needs platform-specific support.
+
+## Selected public examples
+
+A few repositories exploring features used in mobile development:
+
+| Project | Focus | Technologies |
+| --- | --- | --- |
+| [OCR Scanner](https://github.com/mohsinnaqvi606/ocr_scanner_flutter) | Camera-based text recognition | Flutter, Dart, Google ML Kit |
+| [FCM Notifications](https://github.com/mohsinnaqvi606/fcm_notifications) | Push and local notification integration | Flutter, Firebase Cloud Messaging |
+| [Firebase Google Auth](https://github.com/mohsinnaqvi606/firebase_google_auth) | Google sign-in with Firebase Authentication | Flutter, Firebase Auth |
+
+[Browse all public repositories →](https://github.com/mohsinnaqvi606?tab=repositories)
+
+## Toolbox
+
+**Mobile:** Flutter · Dart · Kotlin · Java  
+**Services & integrations:** Firebase · REST APIs · VoIP · Deep links  
+**Workflow:** Git · UI/UX collaboration · Agile development
+
+## GitHub activity
+
+[![Mohsin Naqvi's GitHub stats](https://github-readme-stats.vercel.app/api?username=mohsinnaqvi606&theme=dark&show_icons=true&hide_border=false)](https://github.com/mohsinnaqvi606?tab=overview)
+
+[![GitHub contribution streak](https://streak-stats.demolab.com/?user=mohsinnaqvi606&theme=dark&hide_border=false)](https://github.com/mohsinnaqvi606?tab=overview)
+
+[![Most used languages in public repositories](https://github-readme-stats.vercel.app/api/top-langs/?username=mohsinnaqvi606&theme=dark&hide_border=false&layout=compact)](https://github.com/mohsinnaqvi606?tab=repositories)
+
+[View activity directly on GitHub](https://github.com/mohsinnaqvi606?tab=overview)
+
+## Connect
+
+For professional conversations, find me on [LinkedIn](https://www.linkedin.com/in/mohsinnaqvi606/).  
+For technical questions and answers, visit my [Stack Overflow profile](https://stackoverflow.com/users/16043732/mohsin-naqvi).
+
+<details>
+<summary>Other social profiles</summary>
+
+- [X](https://x.com/mohsinnaqvi606)
+- [Instagram](https://www.instagram.com/mohsinnaqvi606/)
+- [Facebook](https://www.facebook.com/mohsinnaqvi606)
+
+</details>
+
+---
+
+[View my GitHub activity](https://github.com/mohsinnaqvi606?tab=overview)
+
